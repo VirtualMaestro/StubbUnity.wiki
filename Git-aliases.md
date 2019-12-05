@@ -1,4 +1,4 @@
-Here the list of the useful git aliases, which give the possibilities easily to: add/update/remove the framework.
+Here is the list of the useful git aliases, which give the possibilities easily to: add/update/remove the framework.
 You can add these shortcuts to your **.gitconfig** file (under the [alias] block).
 ### Work with submodules (framework)
 _subst = "!f() { git submodule status --recursive;}; f"_
