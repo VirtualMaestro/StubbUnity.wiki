@@ -1,1 +1,1 @@
-Welcome to the StubbUnity wiki!
+StubbUnity - Unity engine game framework based on the ECS paradigm.
