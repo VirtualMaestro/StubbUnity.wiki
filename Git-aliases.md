@@ -13,11 +13,15 @@ _suburc = "!f() { git submodule sync; git submodule update --remote --merge --re
 
 _subrm = "!f() { git submodule deinit -f $1; git rm -f $1; git commit -m 'Removed submodule'; rm -rf .git/modules/$1;}; f"_
 
+_subrea = "!f() { git subrm $2; git suba $1 $2;}; f"_
+
+_submaster = "!f() { git submodule foreach --recursive 'git cou master';}; f"_
+
 ## Optional
 ### Branching
 _co = "!f() { git checkout $1;}; f"_
 
-_cou = "!f() { git checkout $1; git subur;}; f"_
+_cou = "!f() { git checkout $1; git pull; git subur;}; f"_
 
 _con = "!f() { git checkout -b $1; git track;}; f"_
 
@@ -36,6 +40,8 @@ _rtag = "!f() { git fetch --prune origin '+refs/tags/*:refs/tags/*'; git push or
 
 ### Other
 _st = "!f() { git status;}; f"_
+
+_rst = "!f() { git remote show origin;}; f"_
 
 _pu = "!f() { git push origin HEAD;}; f"_
 
